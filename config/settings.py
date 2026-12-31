@@ -37,6 +37,13 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "comptes",
+    "biens",
+    "baux",
+    "tableau_bord",
+    "paiements",
+    "espace_locataire",
+
 ]
 
 MIDDLEWARE = [
@@ -125,3 +132,4 @@ MAILERS = {
         "BACKEND": "django.core.mail.backends.console.EmailBackend",
     },
 }
+
